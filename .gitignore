@@ -1,7 +1,3 @@
-# Build outputs
-/build/bin/
-*.exe
-
 # Wails generated bindings
 /frontend/wailsjs/
 
