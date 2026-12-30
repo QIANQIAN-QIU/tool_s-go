@@ -1,0 +1,18 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "tool_s",
+  "outputfilename": "FlutterToolbox",
+  "frontend:install": "",
+  "frontend:build": "",
+  "author": {
+    "name": "",
+    "email": ""
+  },
+  "info": {
+    "companyName": "ToolS",
+    "productName": "Flutter 工具箱",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2026",
+    "comments": "Flutter 项目管理工具箱"
+  }
+}
