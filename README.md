@@ -2,7 +2,15 @@
 
 基于 **Go 1.26 + Wails v2 + WebView2** 的 Windows 桌面应用，用于管理 Flutter 项目：构建 APK / Windows、创建项目与平台、运行调试、版本号管理、窗口标题 / APK 名称 / 应用图标 / 字体 / Gradle 源配置，以及向终端进程写入文本。
 
-本版采用 Go 全新复刻原 Dart / Flutter 版本，界面与操作流程保持一致，前端为纯静态 HTML / CSS / JS，无 npm 构建步骤。
+本项目使用 Go 与 Wails 原生开发，前端为纯静态 HTML / CSS / JS，无 npm 构建步骤。
+
+---
+
+## 下载预编译程序
+
+[GitHub Releases](https://github.com/QIANQIAN-QIU/tool_s-go/releases) 提供 Windows x64 单文件程序：
+
+- **`FlutterToolbox.exe`**：下载后双击直接运行（依赖系统 WebView2 Runtime，Windows 10/11 一般已内置）。
 
 ---
 
@@ -94,5 +102,4 @@ tool_s/
 ## 说明
 
 - 所有文件操作与命令执行均在本地完成，不联网。
-- 原 Dart / Flutter 版本的文件已移除，本仓库仅保留 Go 实现。
 - 界面使用内置的 AlibabaPuHuiTi 字体，控制台使用 Consolas。
